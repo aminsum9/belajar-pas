@@ -11,11 +11,13 @@ import Step4 from './assets/step-4.png'
 import Step5 from './assets/step-5.png'
 import Step6 from './assets/step-6.png'
 
+import BelajarPasMobile from './assets/belajar-pas-mobile.jpeg'
+
 import Image from 'next/image';
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1">
+    <div className="flex flex-col flex-1 bg-white">
       <Page1 />
       <Page2 />
       <Page3 />
@@ -85,11 +87,11 @@ function Page4() {
       <div>
         <div className='min-h-50 lp-w-card flex items-center justify-center' >
           <div className='border-1' >
-            <Image alt="step-1" src={Step1} className='w-[500px]' />
+            <Image alt="step-1" src={BelajarPasMobile} className='w-[200px]' />
           </div>
         </div>
       </div>
-      <div className='p-5' >
+      <div className='p-2' >
         <p>Anda juga bisa melakukan pengerjaan soal menggunakan smartphone, proses dan hasil yang ditampilkan sama dengan di tampilan desktop.</p>
       </div>
     </div>
